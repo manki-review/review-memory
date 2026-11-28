@@ -367,3 +367,14 @@
   path: key-wallet/src/wallet/managed_wallet_info/wallet_info_interface.rs
   source: dashpay/rust-dashcore#1546
   created_at: 2026-11-28
+- id: learn-1795901991398
+  content: 'Findings like "Every open reads and checksums every header and filter
+    header segment from start to tip" do not apply on
+    `dash-spv/src/storage/segments.rs`: Update: ef60f020 goes back to scanning
+    every segment from the start. The bounded scan missed a stale segment far
+    below the tip, such as the old start segment after an interrupted backfill,
+    so we keep the full scan and accept its cost on open.'
+  scope: repo
+  path: dash-spv/src/storage/segments.rs
+  source: dashpay/rust-dashcore#1544
+  created_at: 2026-11-28
