@@ -378,3 +378,15 @@
   path: dash-spv/src/storage/segments.rs
   source: dashpay/rust-dashcore#1544
   created_at: 2026-11-28
+- id: learn-1795911935515
+  content: "Findings like \"`get_protx_info` sends the hash in Core's display
+    order only if the `ProTxHash` was parsed from RPC JSON\" do not apply on
+    `rpc-client/src/client.rs`: Not changing this: `get_protx_info` now sends
+    the hash with `into_json`, like the other four RPC calls that take a
+    `ProTxHash`, and in the order `rpc-json` decodes `proTxHash` from Core. Both
+    callers take the hash from an RPC response. A `ProTxHash` decoded from
+    consensus bytes displaying in the oth"
+  scope: repo
+  path: rpc-client/src/client.rs
+  source: dashpay/rust-dashcore#1538
+  created_at: 2026-11-29
