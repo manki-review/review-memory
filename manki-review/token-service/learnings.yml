@@ -66,3 +66,14 @@
   path: src/coordinator.ts
   source: manki-review/token-service#146
   created_at: 2026-11-25
+- id: learn-1795969203926
+  content: 'Findings like "The running Manki release loses all memory from the
+    moment this deploys" do not apply on `src/memory.ts`: Not changed, on
+    purpose. The deploy is held until the Manki 7.10 release, which speaks the
+    new protocol. The "Deploy order" section of the PR body says to merge and
+    deploy together with that release, so no running release talks to these
+    endpoints before then. A clean break with no compatibility code'
+  scope: repo
+  path: src/memory.ts
+  source: manki-review/token-service#153
+  created_at: 2026-11-29
