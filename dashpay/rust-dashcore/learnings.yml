@@ -390,3 +390,13 @@
   path: rpc-client/src/client.rs
   source: dashpay/rust-dashcore#1538
   created_at: 2026-11-29
+- id: learn-1795913186069
+  content: 'Findings like "Serializing a status writes nulls where Dash Core omits
+    fields" do not apply on `rpc-json/src/lib.rs`: Not changing this:
+    `MasternodeStatus` is a response type that is never sent back to Core, and
+    `rpc-json` has no convention here, since most of its `Option` fields
+    serialize `None` as `null`.'
+  scope: repo
+  path: rpc-json/src/lib.rs
+  source: dashpay/rust-dashcore#1539
+  created_at: 2026-11-29
