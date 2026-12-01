@@ -432,3 +432,14 @@
   path: .github/workflows/rust.yml
   source: dashpay/rust-dashcore#1570
   created_at: 2026-12-01
+- id: learn-1796147609427
+  content: 'Findings like "The stall detector mistakes socket traffic for reply
+    progress" do not apply on `dash-spv/src/network/manager.rs`: The byte
+    threshold is deliberate. Reply progress alone would flag a peer that is
+    still streaming one big block, since the ledger sees the block only once it
+    is whole. On mainnet the flag mostly catches a peer computing a reply (405
+    episodes over 9 runs, median 2.8 s), and that peer answers a new req'
+  scope: repo
+  path: dash-spv/src/network/manager.rs
+  source: dashpay/rust-dashcore#1375
+  created_at: 2026-12-01
