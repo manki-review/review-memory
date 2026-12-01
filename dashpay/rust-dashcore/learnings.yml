@@ -483,3 +483,14 @@
   path: dash-spv/src/sml_engine.rs
   source: dashpay/rust-dashcore#1421
   created_at: 2026-12-01
+- id: learn-1796169554039
+  content: "Findings like \"A request that never completes retains every send and
+    old refusal\" do not apply on `dash-spv/src/network/broker.rs`: Done for
+    skips and `notfound` in `d4d735fe9`. Such a copy is never answered, so
+    `requeue` now drops one copy of that peer from the request's sends when it
+    records the refusal, and a reply from a peer that holds a copy of a request
+    carried elsewhere drops that copy too. An expired copy is kept on pur"
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1374
+  created_at: 2026-12-01
