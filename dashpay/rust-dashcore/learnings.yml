@@ -400,3 +400,13 @@
   path: rpc-json/src/lib.rs
   source: dashpay/rust-dashcore#1539
   created_at: 2026-11-29
+- id: learn-1796142836009
+  content: 'Findings like "Repairing the block-header tip leaves filter sync ahead
+    of it" do not apply on `dash-spv/src/storage/segments.rs`: No longer applies
+    after the rework in 3ae59f71: a gap on open no longer truncates the store.
+    It returns `Corruption`, and the storage is wiped and synced from scratch,
+    so no store is left above another.'
+  scope: repo
+  path: dash-spv/src/storage/segments.rs
+  source: dashpay/rust-dashcore#1544
+  created_at: 2026-12-01
