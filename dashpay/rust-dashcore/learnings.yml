@@ -410,3 +410,14 @@
   path: dash-spv/src/storage/segments.rs
   source: dashpay/rust-dashcore#1544
   created_at: 2026-12-01
+- id: learn-1796145611266
+  content: 'Findings like "The backlog regression bypasses the public network
+    path" do not apply on `dash-spv/src/network/manager.rs`: Agreed, fixed in
+    `bfeaadd1c` with the helper change in `40e0d6b17`. The test now drives a
+    loopback peer through the running flow controller with the existing
+    `feeders`/`feed` harness. A 2 tick burst at 20 MB/s lifts its cap to 5 MB
+    over 768 KB of real in-flight requests, then it serves that backlog '
+  scope: repo
+  path: dash-spv/src/network/manager.rs
+  source: dashpay/rust-dashcore#1564
+  created_at: 2026-12-01
