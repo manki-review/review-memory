@@ -472,3 +472,14 @@
   path: .github/scripts/ci_config.py
   source: dashpay/rust-dashcore#1490
   created_at: 2026-12-01
+- id: learn-1796169436097
+  content: 'Findings like "The edited quorum-scan assertion already passed before
+    the production fix" do not apply on `dash-spv/src/sml_engine.rs`: The engine
+    test pins that the scan itself fails on an unreadable header. The callers
+    only propagate it with `?`, and the variant that swallowed the error is
+    gone, so a caller cannot ignore it without adding one back. A test through
+    `QRInfo` or the retry path would need a feed that succeeds while a l'
+  scope: repo
+  path: dash-spv/src/sml_engine.rs
+  source: dashpay/rust-dashcore#1421
+  created_at: 2026-12-01
