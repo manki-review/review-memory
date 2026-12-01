@@ -421,3 +421,14 @@
   path: dash-spv/src/network/manager.rs
   source: dashpay/rust-dashcore#1564
   created_at: 2026-12-01
+- id: learn-1796146510876
+  content: "Findings like \"The standalone feature check replaces cross-platform
+    coverage with one Ubuntu run\" do not apply on `.github/workflows/rust.yml`:
+    I'd keep the check on one runner. For the combined build to mask a gap,
+    three things must line up at once: platform-specific code, a missing feature
+    declaration, and another crate of the same group enabling that feature. The
+    target-specific `dash-pow` features are declared by `dashcore_hashes` itsel"
+  scope: repo
+  path: .github/workflows/rust.yml
+  source: dashpay/rust-dashcore#1570
+  created_at: 2026-12-01
