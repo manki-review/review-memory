@@ -463,3 +463,12 @@
   path: dash-spv/src/storage/migrator/mod.rs
   source: dashpay/rust-dashcore#1544
   created_at: 2026-12-01
+- id: learn-1796162356189
+  content: 'Findings like "Cargo package specs bypass dashd setup and
+    crate-specific tests" do not apply on `.github/scripts/ci_config.py`: The
+    `test` command takes crate names, as the workflow and the just recipes pass
+    them. Version-qualified specs are not a supported input.'
+  scope: repo
+  path: .github/scripts/ci_config.py
+  source: dashpay/rust-dashcore#1490
+  created_at: 2026-12-01
