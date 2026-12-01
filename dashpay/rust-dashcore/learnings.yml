@@ -453,3 +453,13 @@
   path: dash-spv/src/storage/mod.rs
   source: dashpay/rust-dashcore#1544
   created_at: 2026-12-01
+- id: learn-1796158900184
+  content: "Findings like \"Folder names are repeated as string literals instead
+    of reusing the storages' `FOLDER_NAME` constants\" do not apply on
+    `dash-spv/src/storage/migrator/mod.rs`: Keeping the literals: the existing
+    `verify_folder` calls in `verify_segments` already use them, and the gap
+    check reads the same paths."
+  scope: repo
+  path: dash-spv/src/storage/migrator/mod.rs
+  source: dashpay/rust-dashcore#1544
+  created_at: 2026-12-01
