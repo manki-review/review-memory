@@ -494,3 +494,14 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1374
   created_at: 2026-12-01
+- id: learn-1796170272381
+  content: "Findings like \"A build failure now hides tests in unrelated crates\"
+    do not apply on `.github/scripts/ci_config.py`: A fallback on failure can't
+    tell the two cases apart. cargo exits 101 for a compile error and for a
+    failing test alike, so the script would rerun every crate on its own after
+    any ordinary test failure. That brings back the per-crate builds exactly
+    when a run is already red, and the slowest jobs woul"
+  scope: repo
+  path: .github/scripts/ci_config.py
+  source: dashpay/rust-dashcore#1570
+  created_at: 2026-12-02
