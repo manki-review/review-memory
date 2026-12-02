@@ -516,3 +516,13 @@
   path: dash-spv/src/sml_engine.rs
   source: dashpay/rust-dashcore#1557
   created_at: 2026-12-02
+- id: learn-1796249706008
+  content: 'Findings like "Filter verification rejects rules that cover the whole
+    crate" do not apply on `.github/scripts/ci_config.py`: Intentional. One
+    fixed form per crate directory keeps the check a plain lookup, and a filter
+    that also fires on `.md` edits would only run more jobs, so there is no
+    reason to widen one.'
+  scope: repo
+  path: .github/scripts/ci_config.py
+  source: dashpay/rust-dashcore#1490
+  created_at: 2026-12-02
