@@ -505,3 +505,14 @@
   path: .github/scripts/ci_config.py
   source: dashpay/rust-dashcore#1570
   created_at: 2026-12-02
+- id: learn-1796248404565
+  content: 'Findings like "Pruning a work list makes an invalid historical quorum
+    visible again" do not apply on `dash-spv/src/sml_engine.rs`: This one is
+    intentional. `Skipped(MissingChainLock)` after a restart is what asks for
+    the work-block list again so the quorum can reach `Verified`, which
+    `a_restored_quorum_waits_for_its_work_block_coinbase` covers on `dev`.
+    Keeping `Invalid` there would break that existing behavior.'
+  scope: repo
+  path: dash-spv/src/sml_engine.rs
+  source: dashpay/rust-dashcore#1557
+  created_at: 2026-12-02
