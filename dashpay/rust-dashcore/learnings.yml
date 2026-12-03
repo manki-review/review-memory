@@ -549,3 +549,14 @@
   path: dash-spv/src/sml_engine.rs
   source: dashpay/rust-dashcore#1578
   created_at: 2026-12-03
+- id: learn-1796329656606
+  content: 'Findings like "Peer churn still changes the sync target after startup"
+    do not apply on `dash-spv/src/sync/block_headers/sync_manager.rs`: This is
+    intended since 5590fbff: with the target taken only when sync starts, a
+    lagging first peer left it below the chain and the progress showed 100
+    percent while headers were still downloading. Every `PeersUpdated` raises it
+    again, as on `dev`. The description said otherwise and is fixed.'
+  scope: repo
+  path: dash-spv/src/sync/block_headers/sync_manager.rs
+  source: dashpay/rust-dashcore#1505
+  created_at: 2026-12-03
