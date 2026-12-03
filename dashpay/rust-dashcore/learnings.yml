@@ -560,3 +560,15 @@
   path: dash-spv/src/sync/block_headers/sync_manager.rs
   source: dashpay/rust-dashcore#1505
   created_at: 2026-12-03
+- id: learn-1796330921777
+  content: 'Findings like "`spendable()` now counts only final coins, but
+    `is_spendable`, `spendable_utxos` and `get_spendable_utxos` still count m"
+    do not apply on `key-wallet/src/utxo.rs`: Kept on purpose: the builder tries
+    the non-final spendable coins to report how much `FundsAwaitingFinality`
+    waits for, so `is_spendable` must include them. Its doc already says a build
+    spends only final UTXOs, and 479c0bd8 adds the same note to
+    `get_spendable_utxos`.'
+  scope: repo
+  path: key-wallet/src/utxo.rs
+  source: dashpay/rust-dashcore#1199
+  created_at: 2026-12-03
