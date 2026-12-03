@@ -537,3 +537,15 @@
   path: .github/workflows/rust.yml
   source: dashpay/rust-dashcore#1490
   created_at: 2026-12-02
+- id: learn-1796323549828
+  content: "Findings like \"A different commitment can inherit the original
+    commitment's verified status\" do not apply on `dash-spv/src/sml_engine.rs`:
+    Not changing this. Lists only enter the engine from diffs checked against
+    their coinbase on our header chain, so a second commitment for the same
+    session needs a reorg that mines a different one, or a tampered local
+    snapshot, which we trust. #1557 already carried the status by type and
+    quorum hash t"
+  scope: repo
+  path: dash-spv/src/sml_engine.rs
+  source: dashpay/rust-dashcore#1578
+  created_at: 2026-12-03
