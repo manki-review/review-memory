@@ -572,3 +572,15 @@
   path: key-wallet/src/utxo.rs
   source: dashpay/rust-dashcore#1199
   created_at: 2026-12-03
+- id: learn-1796331730097
+  content: "Findings like \"Change from our own mempool transaction no longer
+    counts as spendable, unlike Dash Core's `CachedTxIsTrusted`\" do not apply
+    on `key-wallet/src/managed_account/managed_core_funds_account.rs`: Intended,
+    and the point of this PR: our own mempool transaction may never confirm, so
+    a build spends only final coins. The description says the change stays in
+    the unconfirmed bucket, the `update_balance` doc says mempool coins wait
+    there for the network, and `test_self_send_change_in_mempool_stays_"
+  scope: repo
+  path: key-wallet/src/managed_account/managed_core_funds_account.rs
+  source: dashpay/rust-dashcore#1199
+  created_at: 2026-12-03
