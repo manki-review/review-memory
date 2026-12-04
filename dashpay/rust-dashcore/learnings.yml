@@ -631,3 +631,15 @@
   path: dash-spv/src/network/mod.rs
   source: dashpay/rust-dashcore#1588
   created_at: 2026-12-04
+- id: learn-1796399072254
+  content: "Findings like \"Any caller that signs with `sign_tx` directly skips
+    `approve_inputs`, so a signer's refusal is never asked for\" do not apply on
+    `key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs`: Leaving
+    this as is. The hook covers builds that pick their coins inside the build,
+    such as an asset-lock drain, where the caller can't know the inputs
+    beforehand. A direct `sign_tx` caller already holds the transaction and its
+    coins and can get consent before calling it. The doc on `Signer::approve_"
+  scope: repo
+  path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
+  source: dashpay/rust-dashcore#1509
+  created_at: 2026-12-04
