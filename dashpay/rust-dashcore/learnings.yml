@@ -817,3 +817,14 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1374
   created_at: 2026-12-04
+- id: learn-1796405917397
+  content: 'Findings like "Unsolicited or invalid locks can churn the received
+    cache" do not apply on `dash-spv/src/sync/instantsend/sync_manager.rs`:
+    Recording the hash before validation is deliberate: a lock that waits for
+    its quorum must not be downloaded again from every peer announcing it. The
+    lock hash covers the signature, so a made-up lock never hides the real one,
+    and an eviction costs at most one more download of a lock of about 200 byte'
+  scope: repo
+  path: dash-spv/src/sync/instantsend/sync_manager.rs
+  source: dashpay/rust-dashcore#1594
+  created_at: 2026-12-04
