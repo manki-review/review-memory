@@ -749,3 +749,14 @@
   path: dash-spv/src/network/bans.rs
   source: dashpay/rust-dashcore#1587
   created_at: 2026-12-04
+- id: learn-1796403358296
+  content: 'Findings like "An unfinished write starts hedge timers and uses up a
+    timeout attempt" do not apply on `dash-spv/src/network/broker.rs`: Fixed in
+    ed38985f4: the router now gives back the attempt when the write fails,
+    whether the request is still on the wire at that peer or the loss of the
+    connection has already requeued it. The next peer that stalls on the request
+    is blamed again. The hedge timers stay as they are: a write blocked fo'
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1374
+  created_at: 2026-12-04
