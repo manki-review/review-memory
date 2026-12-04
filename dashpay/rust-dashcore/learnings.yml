@@ -607,3 +607,15 @@
   path: dash-spv/src/network/manager.rs
   source: dashpay/rust-dashcore#1375
   created_at: 2026-12-04
+- id: learn-1796397596769
+  content: 'Findings like "Repeated stored indices can erase entries before
+    validation" do not apply on
+    `key-wallet/src/managed_account/address_pool.rs`: Both encoders write
+    `addresses` from a `BTreeMap`, so stored data never holds a repeated index.
+    Only a hand edited or corrupted blob can, and the entries that survive still
+    pass every check, so the result is a consistent pool. Rejecting repeats
+    would need custom map decoders for serde and bincode, t'
+  scope: repo
+  path: key-wallet/src/managed_account/address_pool.rs
+  source: dashpay/rust-dashcore#1590
+  created_at: 2026-12-04
