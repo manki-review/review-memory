@@ -771,3 +771,15 @@
   path: dash-spv/src/network/peer.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-04
+- id: learn-1796404507252
+  content: 'Findings like "A filter batch with a garbled `cfilter` settles as
+    arrived with that filter missing" do not apply on
+    `dash-spv/src/network/broker.rs`: The filters manager catches this gap. When
+    the stop-hash `cfilter` arrives and its batch still misses a height,
+    `FiltersPipeline::receive_with_data` returns the stop hash, the manager
+    releases the `CFilters` key, which drops the `Arrived` entry, and the next
+    tick re-declares the whole batch through '
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-04
