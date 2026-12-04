@@ -783,3 +783,14 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-04
+- id: learn-1796405052452
+  content: 'Findings like "The new retry tests bypass production request
+    registration" do not apply on `dash-spv/src/network/broker.rs`:
+    `mark_on_wire` builds the same `OnWire` entry that `route` registers for a
+    first send (one attempt, fresh clocks, no hedges), so these tests start from
+    a state production reaches, and it is the helper the existing broker and
+    manager tests already use. Routing the requests instead would not expose th'
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-04
