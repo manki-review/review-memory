@@ -713,3 +713,15 @@
   path: dash-spv/src/network/manager.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-04
+- id: learn-1796402583778
+  content: 'Findings like "Account creation cannot reconcile matching accounts
+    already present on one side" do not apply on
+    `key-wallet-manager/src/lib.rs`: Neither case is new in this PR, and both
+    need state the manager itself never builds. A raw account without its
+    managed twin can only come from a `ManagedWalletInfo` saved before this fix
+    and restored with `insert_wallet`, since every other manager path builds the
+    info with `from_wallet`, which regis'
+  scope: repo
+  path: key-wallet-manager/src/lib.rs
+  source: dashpay/rust-dashcore#1596
+  created_at: 2026-12-04
