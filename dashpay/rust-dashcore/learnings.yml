@@ -692,3 +692,13 @@
   path: dash-spv/src/sync/filters/manager.rs
   source: dashpay/rust-dashcore#1595
   created_at: 2026-12-04
+- id: learn-1796401108082
+  content: 'Findings like "The unread `datadirs` field fails the strict Clippy
+    gate" do not apply on `rpc-client/src/test_utils/masternode_network.rs`: No
+    change. `rpc-client/src/lib.rs` has `#![allow(unused)]` at the crate root,
+    so the unread field raises no `dead_code` warning. The pre-commit job, which
+    runs the strict Clippy profile with `-D warnings`, passed on this commit.'
+  scope: repo
+  path: rpc-client/src/test_utils/masternode_network.rs
+  source: dashpay/rust-dashcore#1605
+  created_at: 2026-12-04
