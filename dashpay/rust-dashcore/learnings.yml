@@ -806,3 +806,14 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1586
   created_at: 2026-12-04
+- id: learn-1796405676468
+  content: 'Findings like "The hedger can duplicate a request before its first
+    write starts" do not apply on `dash-spv/src/network/broker.rs`: Before its
+    write the request can only be hedged through `last_answer`, because
+    `overdue_after` is still `HEDGE_OVERDUE` (10 s), longer than `WRITE_TIMEOUT`
+    (5 s), and every answer from the peer refreshes `last_answer`. So a copy
+    goes out only when the peer answered nothing for two seconds and our sm'
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1374
+  created_at: 2026-12-04
