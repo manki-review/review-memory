@@ -584,3 +584,15 @@
   path: key-wallet/src/managed_account/managed_core_funds_account.rs
   source: dashpay/rust-dashcore#1199
   created_at: 2026-12-03
+- id: learn-1796396225336
+  content: 'Findings like "The job filter still creates skipped runs for unrelated
+    checks" do not apply on `.github/workflows/pr-review-policy.yml`:
+    `on.check_run` accepts only `types`, so there is no way to filter by app or
+    check name before GitHub creates the run, and `workflow_run` on the
+    dispatched `Manki` workflow carries no pull request to reconcile. The extra
+    records are also few: GitHub never fires `check_run` for check suites
+    created by'
+  scope: repo
+  path: .github/workflows/pr-review-policy.yml
+  source: dashpay/rust-dashcore#1592
+  created_at: 2026-12-04
