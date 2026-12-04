@@ -619,3 +619,15 @@
   path: key-wallet/src/managed_account/address_pool.rs
   source: dashpay/rust-dashcore#1590
   created_at: 2026-12-04
+- id: learn-1796398998648
+  content: 'Findings like "Existing callers can no longer construct a
+    `HeadersRequest`" do not apply on `dash-spv/src/network/mod.rs`: The new
+    field is intentional and the PR title carries the breaking `!`. Since
+    `stop_hash` is an `Option`, a caller keeps the old behaviour by adding
+    `stop_hash: None`, a one line change. A separate bounded request type or
+    builder would duplicate the `Request` impl and the send path for the same
+    `get'
+  scope: repo
+  path: dash-spv/src/network/mod.rs
+  source: dashpay/rust-dashcore#1588
+  created_at: 2026-12-04
