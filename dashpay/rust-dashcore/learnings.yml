@@ -596,3 +596,14 @@
   path: .github/workflows/pr-review-policy.yml
   source: dashpay/rust-dashcore#1592
   created_at: 2026-12-04
+- id: learn-1796396510464
+  content: 'Findings like "The first silent sample can mark a peer stalled a tick
+    early" do not apply on `dash-spv/src/network/manager.rs`: Recording the
+    `Instant` of the first silent tick moves the error rather than removing it.
+    The flow controller cannot see when the request went out, so the flag would
+    come up to one tick late instead of one tick early, which is the same as
+    requiring nine ticks instead of eight. The flag only decides '
+  scope: repo
+  path: dash-spv/src/network/manager.rs
+  source: dashpay/rust-dashcore#1375
+  created_at: 2026-12-04
