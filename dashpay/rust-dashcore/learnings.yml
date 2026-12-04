@@ -840,3 +840,15 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1611
   created_at: 2026-12-04
+- id: learn-1796425264511
+  content: 'Findings like "Confirmation can hide a lock received before the block"
+    do not apply on `dash-spv/src/sync/mempool/manager.rs`: The line does exist
+    on the retry path. `validate_pending` calls
+    `self.verify(&pending_lock.instant_lock)`
+    (https://github.com/dashpay/rust-dashcore/blob/badec4ffbe/dash-spv/src/sync/instantsend/manager.rs#L278),
+    and `verify` runs `InstantLockValidator::new(cycle).validate(lock)`
+    (https://github.com/'
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1611
+  created_at: 2026-12-04
