@@ -702,3 +702,14 @@
   path: rpc-client/src/test_utils/masternode_network.rs
   source: dashpay/rust-dashcore#1605
   created_at: 2026-12-04
+- id: learn-1796401605117
+  content: 'Findings like "The eviction test bypasses reconnect negotiation" do
+    not apply on `dash-spv/src/network/manager.rs`: `use_plain_headers` is the
+    call the reader makes after a failed `headers2`, and `wants_plain_headers`
+    is the check the handshake reads, so the test drives the production path
+    rather than a hand-set field. The live part of the same test already shows
+    that this check decides what a reconnect sends. Re'
+  scope: repo
+  path: dash-spv/src/network/manager.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-04
