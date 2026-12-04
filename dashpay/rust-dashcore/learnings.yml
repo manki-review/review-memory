@@ -643,3 +643,14 @@
   path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
   source: dashpay/rust-dashcore#1509
   created_at: 2026-12-04
+- id: learn-1796399341053
+  content: "Findings like \"Expired records stay in memory while the peer set is
+    full\" do not apply on `dash-spv/src/network/bans.rs`: While the peer set is
+    full the table cannot grow, so there is nothing for a periodic sweep to
+    reclaim beyond what the next candidate read takes. New entries come only
+    from dials, which run through `next_candidates` and its sweep, or from bans,
+    and every ban path (`ban_peer`, the kick, the reader's `"
+  scope: repo
+  path: dash-spv/src/network/bans.rs
+  source: dashpay/rust-dashcore#1587
+  created_at: 2026-12-04
