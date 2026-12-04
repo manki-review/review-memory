@@ -725,3 +725,15 @@
   path: key-wallet-manager/src/lib.rs
   source: dashpay/rust-dashcore#1596
   created_at: 2026-12-04
+- id: learn-1796402742866
+  content: "Findings like \"A lock announced again after 60 seconds is downloaded
+    again, even when it is already cached or pending\" do not apply on
+    `dash-spv/src/sync/instantsend/manager.rs`: A repeat download after 60
+    seconds costs one small `islock` per lock, and only after a reconnect or a
+    new peer's `mempool` reply. `process_instantlock` drops a cached lock by
+    txid before any validation, and a pending one only fails a quorum lookup, so
+    no BLS work is repeated. Keeping lock hashes for"
+  scope: repo
+  path: dash-spv/src/sync/instantsend/manager.rs
+  source: dashpay/rust-dashcore#1594
+  created_at: 2026-12-04
