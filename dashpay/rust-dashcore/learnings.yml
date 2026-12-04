@@ -684,3 +684,11 @@
   path: dash-spv/src/sync/filters/manager.rs
   source: dashpay/rust-dashcore#1595
   created_at: 2026-12-04
+- id: learn-1796400166486
+  content: 'Findings like "The rewritten corruption test no longer reaches the
+    batch header read" do not apply on `dash-spv/src/sync/filters/manager.rs`:
+    @t3.md'
+  scope: repo
+  path: dash-spv/src/sync/filters/manager.rs
+  source: dashpay/rust-dashcore#1595
+  created_at: 2026-12-04
