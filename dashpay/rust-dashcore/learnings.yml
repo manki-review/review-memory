@@ -828,3 +828,15 @@
   path: dash-spv/src/sync/instantsend/sync_manager.rs
   source: dashpay/rust-dashcore#1594
   created_at: 2026-12-04
+- id: learn-1796414045685
+  content: 'Findings like "A lock that arrived before dispatch is forgotten in
+    three cases, so the broadcast still gets the no-lock warning" do not apply
+    on `dash-spv/src/sync/mempool/manager.rs`: The three cases share one shape:
+    the lock arrived before we dispatched, and the client no longer holds it
+    when we do (a peer relayed the transaction first and the wallet found it
+    irrelevant, the buffer dropped it, or a disconnect cleared it). For those
+    the line stays true as worded: no lock was seen'
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1611
+  created_at: 2026-12-04
