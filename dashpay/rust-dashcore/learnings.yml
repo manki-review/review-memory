@@ -677,3 +677,10 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1586
   created_at: 2026-12-04
+- id: learn-1796400097987
+  content: 'Findings like "The corruption test duplicates the dummy-header storage
+    fixture" do not apply on `dash-spv/src/sync/filters/manager.rs`: @t2.md'
+  scope: repo
+  path: dash-spv/src/sync/filters/manager.rs
+  source: dashpay/rust-dashcore#1595
+  created_at: 2026-12-04
