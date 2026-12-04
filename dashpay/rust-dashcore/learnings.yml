@@ -760,3 +760,14 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1374
   created_at: 2026-12-04
+- id: learn-1796404280714
+  content: 'Findings like "Handshake reads bypass the undecodable-frame budget" do
+    not apply on `dash-spv/src/network/peer.rs`: The handshake and the latency
+    probe each end at a 5 s deadline, and both loops already drop any valid
+    message they do not need (`_ =＞ {}`) at the same cost as a skipped frame. A
+    peer can flood those 10 s with well-formed `inv` or `addr` messages just as
+    well, so a separate budget for undecodable fra'
+  scope: repo
+  path: dash-spv/src/network/peer.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-04
