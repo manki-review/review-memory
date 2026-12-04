@@ -665,3 +665,15 @@
   path: dash-spv/src/network/bans.rs
   source: dashpay/rust-dashcore#1587
   created_at: 2026-12-04
+- id: learn-1796399923504
+  content: "Findings like \"The eviction key does not preserve the order locks
+    were first parked\" do not apply on `dash-spv/src/sync/mempool/manager.rs`:
+    Ordering by last delivery is intended, and f736d9ac9 restores it: a
+    re-delivered lock gets a fresh park time again. A parked lock has to outlive
+    the InstantSend manager's one-hour block on repeats, and keeping the first
+    park time let a prune remove a lock right after it was validated again. Two
+    lock"
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1586
+  created_at: 2026-12-04
