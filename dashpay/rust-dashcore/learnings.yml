@@ -863,3 +863,14 @@
   path: crypto/src/ml_kem.rs
   source: dashpay/rust-dashcore#1613
   created_at: 2026-12-05
+- id: learn-1796503086387
+  content: "Findings like \"The malformed-key test does not protect the early
+    P-384 rejection\" do not apply on `crypto/src/ml_dsa_ecdsa_p384.rs`: Agreed
+    that the test passes in either order, but I'm leaving it without a test, for
+    the reason given on the same question in #1613. The order changes only the
+    cost, not the result. `MlDsa65PublicKey::from_bytes` accepts every 1952 byte
+    string, so a bad P-384 point gives the same `EcdsaP384(InvalidPu"
+  scope: repo
+  path: crypto/src/ml_dsa_ecdsa_p384.rs
+  source: dashpay/rust-dashcore#1616
+  created_at: 2026-12-05
