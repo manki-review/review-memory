@@ -852,3 +852,14 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1611
   created_at: 2026-12-04
+- id: learn-1796502326829
+  content: "Findings like \"The wrong-length test does not catch key expansion
+    before rejection\" do not apply on `crypto/src/ml_kem.rs`: Agreed that the
+    test can't tell the two orderings apart, but I'm leaving it without a test.
+    The early guard changes only the cost, not the behavior. Both paths return
+    the same `InvalidCiphertextLength { expected, got }`. `from_seed` takes any
+    64 bytes and cannot fail, and nothing public shows whethe"
+  scope: repo
+  path: crypto/src/ml_kem.rs
+  source: dashpay/rust-dashcore#1613
+  created_at: 2026-12-05
