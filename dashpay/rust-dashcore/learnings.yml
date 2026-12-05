@@ -874,3 +874,14 @@
   path: crypto/src/ml_dsa_ecdsa_p384.rs
   source: dashpay/rust-dashcore#1616
   created_at: 2026-12-05
+- id: learn-1796512138306
+  content: "Findings like \"PR description still lists an RFC 10073 Appendix D
+    test that this revision deletes\" do not apply on
+    `crypto/src/ml_dsa_ecdsa_p384.rs`: The description was updated right after
+    bf070354. It now says `M'` matched the RFC's Appendix D example when the
+    code was written, and that the Appendix E vectors pin `M'` through `sign`
+    and `verify`. It no longer claims a test does it."
+  scope: repo
+  path: crypto/src/ml_dsa_ecdsa_p384.rs
+  source: dashpay/rust-dashcore#1614
+  created_at: 2026-12-05
