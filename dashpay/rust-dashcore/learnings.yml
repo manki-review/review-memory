@@ -885,3 +885,15 @@
   path: crypto/src/ml_dsa_ecdsa_p384.rs
   source: dashpay/rust-dashcore#1614
   created_at: 2026-12-05
+- id: learn-1796531105339
+  content: "Findings like \"The composite separation test bypasses the public
+    derivation path\" do not apply on `key-wallet/src/derivation_hardened.rs`:
+    Keeping this test at the node level. The property it checks is that the
+    composite's ML-DSA-65 half differs from a standalone ML-DSA-65 key expanded
+    from the same node, which needs the two labels to differ (RFC 10073).
+    Through the public API that can't be tested: every `HardenedKeyPath` has the
+    key t"
+  scope: repo
+  path: key-wallet/src/derivation_hardened.rs
+  source: dashpay/rust-dashcore#1618
+  created_at: 2026-12-06
