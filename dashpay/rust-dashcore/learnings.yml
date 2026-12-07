@@ -975,3 +975,13 @@
   path: dash-spv/src/sync/block_headers/manager.rs
   source: dashpay/rust-dashcore#1505
   created_at: 2026-12-07
+- id: learn-1796667624393
+  content: 'Findings like "A configured peer below the last checkpoint can never
+    connect, so a restricted client stops syncing" do not apply on
+    `dash-spv/src/network/peer.rs`: Deliberate: a node below the last checkpoint
+    cannot serve the checkpointed chain, so syncing from it stops short anyway.
+    Each attempt logs that the peer is below the last checkpoint.'
+  scope: repo
+  path: dash-spv/src/network/peer.rs
+  source: dashpay/rust-dashcore#1582
+  created_at: 2026-12-07
