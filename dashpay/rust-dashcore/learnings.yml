@@ -1038,3 +1038,11 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1610
   created_at: 2026-12-07
+- id: learn-1796685926302
+  content: 'Findings like "The early QRInfo refusal test does not exercise status
+    rollback" do not apply on `dash-spv/src/sml_engine.rs`: Keeping the tests as
+    they are for this PR: they cover the shared status map that consumers read.'
+  scope: repo
+  path: dash-spv/src/sml_engine.rs
+  source: dashpay/rust-dashcore#1578
+  created_at: 2026-12-07
