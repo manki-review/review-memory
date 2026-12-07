@@ -1013,3 +1013,16 @@
   path: dash-spv/tests/dashd_masternode/main.rs
   source: dashpay/rust-dashcore#1584
   created_at: 2026-12-07
+- id: learn-1796676877735
+  content: 'Findings like "A previously irrelevant transaction can become wallet
+    relevant after its lock is discarded" do not apply on
+    `dash-spv/src/sync/mempool/manager.rs`: Left as is on purpose; this is the
+    trade-off accepted in
+    https://github.com/dashpay/rust-dashcore/pull/1610#issuecomment-7490323038.
+    A lock of a transaction received in the last 180 seconds is not parked, so a
+    transaction that turns relevant later, after a wallet is added, arrives
+    without its lock a'
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1610
+  created_at: 2026-12-07
