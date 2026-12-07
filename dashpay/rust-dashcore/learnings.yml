@@ -1026,3 +1026,15 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1610
   created_at: 2026-12-07
+- id: learn-1796676978687
+  content: "Findings like \"Dropping a parked InstantSend lock when the buffer is
+    full is now logged only at debug level\" do not apply on
+    `dash-spv/src/sync/mempool/manager.rs`: Left at `debug` on purpose. During
+    spam this line fires once per incoming lock, which is the volume that should
+    stay out of `info`/`warn` (see ZocoLini's note on
+    https://github.com/dashpay/rust-dashcore/pull/1611#pullrequestreview-622565\
+    1160). The old `warn` fired per dropped lock in the same way, a"
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1610
+  created_at: 2026-12-07
