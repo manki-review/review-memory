@@ -1003,3 +1003,13 @@
   path: Justfile
   source: dashpay/rust-dashcore#1583
   created_at: 2026-12-07
+- id: learn-1796674555967
+  content: 'Findings like "The dashd test for deferred InstantLocks is deleted
+    instead of adapted" do not apply on
+    `dash-spv/tests/dashd_masternode/main.rs`: Its locks arrive before any
+    header is stored, so the cycle check drops them; the unit tests cover the
+    deferred path.'
+  scope: repo
+  path: dash-spv/tests/dashd_masternode/main.rs
+  source: dashpay/rust-dashcore#1584
+  created_at: 2026-12-07
