@@ -995,3 +995,11 @@
   path: .github/workflows/build-and-test.yml
   source: dashpay/rust-dashcore#1583
   created_at: 2026-12-07
+- id: learn-1796667884126
+  content: 'Findings like "The exclusion list does not stop explicit SPV and
+    wallet test runs" do not apply on `Justfile`: Those are the crates CI exists
+    to test, so the list is not meant to exclude them.'
+  scope: repo
+  path: Justfile
+  source: dashpay/rust-dashcore#1583
+  created_at: 2026-12-07
