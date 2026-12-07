@@ -908,3 +908,14 @@
   path: rpc-json/src/lib.rs
   source: dashpay/rust-dashcore#1621
   created_at: 2026-12-07
+- id: learn-1796615541772
+  content: "Findings like \"Comparing a state with no owner payout produces a diff
+    that keeps the old payout\" do not apply on `rpc-json/src/lib.rs`: This is
+    the same point as the earlier thread, so I'm leaving it as it is. The doc of
+    `compare_to_newer_dmn_state` already states that a diff cannot clear every
+    owner payout field at once, and Core never removes an owner payout without
+    replacing it. Neither released Core nor the draft prints an empty"
+  scope: repo
+  path: rpc-json/src/lib.rs
+  source: dashpay/rust-dashcore#1621
+  created_at: 2026-12-07
