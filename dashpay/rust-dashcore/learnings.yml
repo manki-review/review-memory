@@ -919,3 +919,14 @@
   path: rpc-json/src/lib.rs
   source: dashpay/rust-dashcore#1621
   created_at: 2026-12-07
+- id: learn-1796634833082
+  content: "Findings like \"Following Core diffs retains an operator payout after
+    Core clears it\" do not apply on `rpc-json/src/lib.rs`: Pre-existing Dash
+    Core behavior (out of scope for #1580): Core's `core_write.cpp` omits
+    `operatorPayoutAddress` in `protx listdiff` when cleared, which is
+    explicitly documented and covered by the existing recorded test in
+    `protx_listdiff.rs:283-295`."
+  scope: repo
+  path: rpc-json/src/lib.rs
+  source: dashpay/rust-dashcore#1580
+  created_at: 2026-12-07
