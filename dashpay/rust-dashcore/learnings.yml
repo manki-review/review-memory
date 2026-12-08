@@ -1105,3 +1105,15 @@
   path: dash-spv/src/sml_engine.rs
   source: dashpay/rust-dashcore#1591
   created_at: 2026-12-08
+- id: learn-1796732191187
+  content: "Findings like \"An undecodable reply can clear charges for unrelated
+    requests\" do not apply on `dash-spv/src/network/costs.rs`:
+    `settle_undecodable` picks the oldest owed entry of the frame's command, so
+    every earlier in-order entry was sent before any request this frame can
+    answer. A peer that answers in order has skipped them, which is the same
+    proof `settle` uses for a decoded reply through `complete`. Their broker
+    reques"
+  scope: repo
+  path: dash-spv/src/network/costs.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-08
