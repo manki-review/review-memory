@@ -1128,3 +1128,13 @@
   path: dash-spv/src/sync/filters/pipeline.rs
   source: dashpay/rust-dashcore#1595
   created_at: 2026-12-08
+- id: learn-1796745689480
+  content: 'Findings like "The new type-19 block test passes without any line this
+    PR changes" do not apply on `dash/src/blockdata/transaction/mod.rs`: Keeping
+    this test intentionally: unlike the 3-byte `0xffff` test above it, this pins
+    a 20,029-byte `Unknown(19)` payload (multi-byte CompactSize) and confirms
+    large unknown special payloads stay aligned in blocks.'
+  scope: repo
+  path: dash/src/blockdata/transaction/mod.rs
+  source: dashpay/rust-dashcore#1629
+  created_at: 2026-12-08
