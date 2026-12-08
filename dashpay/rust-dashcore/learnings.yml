@@ -1057,3 +1057,15 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1374
   created_at: 2026-12-08
+- id: learn-1796728490938
+  content: "Findings like \"Header decode failures are attributed to requests that
+    may not have been answered\" do not apply on
+    `dash-spv/src/network/broker.rs`: A garbled frame carries nothing that tells
+    an announcement from the reply, so the choice is between retrying and
+    waiting. Retrying costs at most one duplicate `getheaders`, which
+    `Broker::release` drops if it is still queued. Waiting leaves the request
+    stalled behind the peer's other answers, which "
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-08
