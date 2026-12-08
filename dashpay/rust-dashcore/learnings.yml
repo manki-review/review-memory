@@ -1046,3 +1046,14 @@
   path: dash-spv/src/sml_engine.rs
   source: dashpay/rust-dashcore#1578
   created_at: 2026-12-07
+- id: learn-1796728136726
+  content: 'Findings like "Retrying one block resends the entire inventory batch"
+    do not apply on `dash-spv/src/network/broker.rs`: The broker never receives
+    a `GetData` with more than one block. The only block request it routes is
+    `BlockRequest`, which builds a single `Inventory::Block`
+    (`network/mod.rs:79`), and the other `GetData` senders use `send_to` without
+    block keys. Storing the message per key and requeueing one copy pe'
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1374
+  created_at: 2026-12-08
