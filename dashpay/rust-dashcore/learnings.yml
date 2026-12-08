@@ -1069,3 +1069,15 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-08
+- id: learn-1796728641461
+  content: 'Findings like "An unanswered obsolete batch can indefinitely block a
+    wallet rescan" do not apply on `dash-spv/src/sync/filters/pipeline.rs`: A
+    draining request keeps retrying until it is answered: the broker holds its
+    key until we release it, requeues it when its peer disconnects
+    (`requeue_from`) and retries it without kicking after repeated timeouts
+    (`expire`), and the only `broker.clear` is in `stop`, after which
+    `start_sync` builds ne'
+  scope: repo
+  path: dash-spv/src/sync/filters/pipeline.rs
+  source: dashpay/rust-dashcore#1595
+  created_at: 2026-12-08
