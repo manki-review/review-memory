@@ -1093,3 +1093,15 @@
   path: dash-spv/src/network/manager.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-08
+- id: learn-1796731109391
+  content: "Findings like \"The new refusal also applies to Dash Core's regtest
+    override\" do not apply on `dash-spv/src/sml_engine.rs`: This refusal can't
+    fire on regtest. Dash Core writes the per-quorum-index key that
+    `lastCommitmentPerIndex` reads only for rotating types
+    (`blockprocessor.cpp`, the `rotation_enabled` branch). On regtest,
+    `llmq_test_dip0024` is the only rotating type and is also the default. Every
+    type `-llmqtestins"
+  scope: repo
+  path: dash-spv/src/sml_engine.rs
+  source: dashpay/rust-dashcore#1591
+  created_at: 2026-12-08
