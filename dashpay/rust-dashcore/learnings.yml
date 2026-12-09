@@ -1228,3 +1228,13 @@
   path: dash-spv/src/sync/block_headers/manager.rs
   source: dashpay/rust-dashcore#1582
   created_at: 2026-12-09
+- id: learn-1796845685220
+  content: "Findings like \"A seeded UTXO can override the funding account's
+    current finality\" do not apply on
+    `key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs`: Keeping
+    fresh coins in `add_inputs` is the caller's responsibility. The account's
+    copy is not consulted for seeded inputs by design."
+  scope: repo
+  path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
+  source: dashpay/rust-dashcore#1199
+  created_at: 2026-12-09
