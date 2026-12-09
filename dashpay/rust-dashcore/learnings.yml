@@ -1159,3 +1159,14 @@
   path: dash-spv/src/network/manager.rs
   source: dashpay/rust-dashcore#1375
   created_at: 2026-12-09
+- id: learn-1796805067759
+  content: 'Findings like "A filter batch with one garbled `cfilter` is settled
+    with that filter missing" do not apply on `dash-spv/src/network/broker.rs`:
+    The filters pipeline recovers the missing filter. When the stop `cfilter`
+    reaches a tracker that is still incomplete, `receive_with_data` in
+    `sync/filters/pipeline.rs` returns the stop hash. `sync_manager.rs` then
+    releases the `CFilters` key, and the next tick requests the batch again.'
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-09
