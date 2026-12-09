@@ -1238,3 +1238,12 @@
   path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
   source: dashpay/rust-dashcore#1199
   created_at: 2026-12-09
+- id: learn-1796849795711
+  content: "Findings like \"`tip_header` return type change breaks platform's
+    `tip_block_time`\" do not apply on `dash-spv/src/client/core.rs`: The break
+    is intended: callers now see header read failures. The title is marked with
+    `!`."
+  scope: repo
+  path: dash-spv/src/client/core.rs
+  source: dashpay/rust-dashcore#1575
+  created_at: 2026-12-09
