@@ -1247,3 +1247,13 @@
   path: dash-spv/src/client/core.rs
   source: dashpay/rust-dashcore#1575
   created_at: 2026-12-09
+- id: learn-1796850022730
+  content: "Findings like \"A corrupted cached chainlock now deletes all synced
+    data instead of being dropped where it is loaded\" do not apply on
+    `dash-spv/src/client/lifecycle.rs`: Intended. Any corruption found at
+    startup triggers a full resync, the one recovery path we keep. We don't add
+    per-key partial recovery."
+  scope: repo
+  path: dash-spv/src/client/lifecycle.rs
+  source: dashpay/rust-dashcore#1575
+  created_at: 2026-12-09
