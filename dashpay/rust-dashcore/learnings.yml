@@ -1170,3 +1170,14 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-09
+- id: learn-1796805131794
+  content: 'Findings like "The latency probe reports a failed transport as a
+    successful connection" do not apply on `dash-spv/src/network/peer.rs`: The
+    probe loop ended on a framing error or EOF the same way before this branch.
+    This change only adapts it to the new `Frame` item. A broken stream is still
+    caught right after `connect`: the reader that `spawn_reader` starts on the
+    same stream gets the same error or EOF, breaks and reports the peer '
+  scope: repo
+  path: dash-spv/src/network/peer.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-09
