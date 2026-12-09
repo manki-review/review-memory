@@ -1193,3 +1193,15 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-09
+- id: learn-1796815396743
+  content: 'Findings like "`decode_point` and the compressed-point constants
+    repeat `ecdsa_p384`" do not apply on `crypto/src/ml_kem_ecdh_p384.rs`: This
+    is code of #1635, where the same finding was raised and is fixed in
+    235e8181, now merged into this branch. The decoding and the tag bytes moved
+    to a private `p384_point` module that both `ecdsa_p384` and
+    `ml_kem_ecdh_p384` call. The KEM feature does not enable `ecdsa-p384`, on
+    purpose: the spec'
+  scope: repo
+  path: crypto/src/ml_kem_ecdh_p384.rs
+  source: dashpay/rust-dashcore#1636
+  created_at: 2026-12-09
