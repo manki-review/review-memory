@@ -1205,3 +1205,15 @@
   path: crypto/src/ml_kem_ecdh_p384.rs
   source: dashpay/rust-dashcore#1636
   created_at: 2026-12-09
+- id: learn-1796815467671
+  content: 'Findings like "Compressed P-384 point decoding and its tag constants
+    repeat code from `ecdsa_p384`" do not apply on
+    `crypto/src/ml_kem_ecdh_p384.rs`: Done in 235e8181. The tag bytes, the
+    length of a compressed point and `decode_compressed_point` now live in a
+    private `p384_point` module, gated on either feature, and both `ecdsa_p384`
+    and `ml_kem_ecdh_p384` call it. Neither feature depends on the other. The
+    tests of both modules pass unchanged, so'
+  scope: repo
+  path: crypto/src/ml_kem_ecdh_p384.rs
+  source: dashpay/rust-dashcore#1635
+  created_at: 2026-12-09
