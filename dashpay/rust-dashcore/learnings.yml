@@ -1266,3 +1266,15 @@
   path: dash-spv/src/sync/block_headers/manager.rs
   source: dashpay/rust-dashcore#1575
   created_at: 2026-12-09
+- id: learn-1797103283700
+  content: "Findings like \"Mempool activation settings use a builder method,
+    while every other sync manager setting goes through `new`\" do not apply on
+    `dash-spv/src/sync/mempool/manager.rs`: Leaving the builder.
+    `MempoolManager::new` has 18 call sites, 17 of them tests that don't care
+    about this option, and two more positional `bool`s on it would touch every
+    one. The builder keeps the option off unless the client asks for it. --- 🤖
+    Posted autonomously by Claude (claude-fable-5-2) on be"
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1512
+  created_at: 2026-12-12
