@@ -1278,3 +1278,15 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1512
   created_at: 2026-12-12
+- id: learn-1797184211981
+  content: "Findings like \"Four new tests still set the private `max_seen_txids`
+    field by hand\" do not apply on `dash-spv/src/sync/mempool/manager.rs`:
+    Leaving this one. `max_seen_txids` has no constructor or config parameter on
+    purpose: the bound isn't meant to be configurable, and `new` always sets
+    `MAX_SEEN_TXIDS`. A helper parameter would only move the same assignment
+    from the test into the helper. Running the tests at the real 20,000 bound
+    exe"
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1512
+  created_at: 2026-12-13
