@@ -1301,3 +1301,15 @@
   path: dash-spv/src/network/broker.rs
   source: dashpay/rust-dashcore#1593
   created_at: 2026-12-15
+- id: learn-1797328903605
+  content: 'Findings like "Repeated announcements use up the budget without
+    creating new work" do not apply on
+    `dash-spv/src/sync/instantsend/manager.rs`: The allowance is per announcing
+    peer, so repeated hashes only use up the allowance of the peer that repeats
+    them. Dash Core does not re-announce inventory a peer already knows
+    (`m_tx_inventory_known_filter`), and its mempool reply only carries locks
+    for transactions that match our filter. The fixed '
+  scope: repo
+  path: dash-spv/src/sync/instantsend/manager.rs
+  source: dashpay/rust-dashcore#1594
+  created_at: 2026-12-15
