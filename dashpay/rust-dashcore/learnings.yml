@@ -1290,3 +1290,14 @@
   path: dash-spv/src/sync/mempool/manager.rs
   source: dashpay/rust-dashcore#1512
   created_at: 2026-12-13
+- id: learn-1797301997100
+  content: 'Findings like "Decode failures grow an address set that survives every
+    retry" do not apply on `dash-spv/src/network/broker.rs`: The set gains at
+    most one entry for each distinct address that garbled this one request, and
+    it is freed with the key when the request is released. A peer is also
+    dropped after 3 garbled replies in a row. The history never lapses on
+    purpose: with a lapsing or capped one, a block that every peer garb'
+  scope: repo
+  path: dash-spv/src/network/broker.rs
+  source: dashpay/rust-dashcore#1593
+  created_at: 2026-12-15
