@@ -1355,3 +1355,13 @@
   path: dash-spv/src/validation/instantlock.rs
   source: dashpay/rust-dashcore#1639
   created_at: 2026-12-15
+- id: learn-1797377673648
+  content: 'Findings like "Each verification now clones the whole cycle map of
+    about 32 quorum entries" do not apply on
+    `dash-spv/src/validation/instantlock.rs`: The clone costs little next to the
+    BLS check, and owning the quorums lets the public validator outlive the
+    engine lock.'
+  scope: repo
+  path: dash-spv/src/validation/instantlock.rs
+  source: dashpay/rust-dashcore#1639
+  created_at: 2026-12-15
