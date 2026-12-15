@@ -1345,3 +1345,13 @@
   path: .github/workflows/rust.yml
   source: dashpay/rust-dashcore#1490
   created_at: 2026-12-15
+- id: learn-1797377595755
+  content: 'Findings like "`from_client` puts a client query inside the validation
+    module instead of on `DashSpvClient`" do not apply on
+    `dash-spv/src/validation/instantlock.rs`: A constructor on the validator
+    keeps it next to `from_engine`, which builds it the same way for the
+    manager.'
+  scope: repo
+  path: dash-spv/src/validation/instantlock.rs
+  source: dashpay/rust-dashcore#1639
+  created_at: 2026-12-15
