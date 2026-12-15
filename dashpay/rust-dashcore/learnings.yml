@@ -1336,3 +1336,12 @@
   path: dash/src/pow.rs
   source: dashpay/rust-dashcore#1671
   created_at: 2026-12-15
+- id: learn-1797374863824
+  content: 'Findings like "The PR description still describes the replaced
+    detector and skips that are not implemented" do not apply on
+    `.github/workflows/rust.yml`: The description is current. The outdated lines
+    are in the CodeRabbit summary, which it regenerates.'
+  scope: repo
+  path: .github/workflows/rust.yml
+  source: dashpay/rust-dashcore#1490
+  created_at: 2026-12-15
