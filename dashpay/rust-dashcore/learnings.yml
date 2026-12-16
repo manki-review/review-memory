@@ -1417,3 +1417,15 @@
   path: .github/workflows/manki.yml
   source: dashpay/rust-dashcore#1673
   created_at: 2026-12-16
+- id: learn-1797381811226
+  content: 'Findings like "Funding allocates and copies a finality table sized by
+    the entire account" do not apply on
+    `key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs`: Leaving
+    this as is. The table holds one small entry per account coin. That is the
+    same order of size as the `owned` set funding already builds for every
+    unreserved coin, and smaller than the `Utxo` clones `add_funding` takes as
+    selectable inputs. A copy seeded after funding can be any account coin, '
+  scope: repo
+  path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
+  source: dashpay/rust-dashcore#1672
+  created_at: 2026-12-16
