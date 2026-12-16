@@ -1441,3 +1441,14 @@
   path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
   source: dashpay/rust-dashcore#1672
   created_at: 2026-12-16
+- id: learn-1797396978240
+  content: "Findings like \"A timed-out txid can be queued twice on one peer, so
+    `queued` no longer matches that peer's queue\" do not apply on
+    `dash-spv/src/sync/mempool/manager.rs`: The extra copy is harmless. When it
+    reaches the front of the queue, `send_queued` skips it because the txid is
+    already pending or in `seen_txids`. The only cost is one slot of that peer's
+    cap until then."
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1645
+  created_at: 2026-12-16
