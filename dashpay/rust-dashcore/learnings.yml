@@ -1377,3 +1377,13 @@
   path: rpc-json/tests/protx_listdiff.rs
   source: dashpay/rust-dashcore#1643
   created_at: 2026-12-16
+- id: learn-1797379818116
+  content: 'Findings like "Filter-header lookup failures can leave an incomplete
+    filter batch stuck" do not apply on
+    `dash-spv/src/sync/filters/sync_manager.rs`: Batches are only requested
+    below the stored filter headers, so both headers exist. A failed read is a
+    storage error, which the manager returns instead of stalling quietly.'
+  scope: repo
+  path: dash-spv/src/sync/filters/sync_manager.rs
+  source: dashpay/rust-dashcore#1647
+  created_at: 2026-12-16
