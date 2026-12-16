@@ -1365,3 +1365,15 @@
   path: dash-spv/src/validation/instantlock.rs
   source: dashpay/rust-dashcore#1639
   created_at: 2026-12-15
+- id: learn-1797379481446
+  content: 'Findings like "Applying Core 24 diffs leaves cleared masternode
+    addresses in the list" do not apply on `rpc-json/tests/protx_listdiff.rs`:
+    Keeping this as a documented limit. Without `-deprecatedrpc=service`, Core
+    24 prints no address field when it empties the address, so a diff cannot
+    tell that apart from no change. Guessing the reset from a new operator key
+    plus a new ban would wrongly clear a valid address when Core only re-encodes
+    '
+  scope: repo
+  path: rpc-json/tests/protx_listdiff.rs
+  source: dashpay/rust-dashcore#1643
+  created_at: 2026-12-16
