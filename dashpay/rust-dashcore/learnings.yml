@@ -1429,3 +1429,15 @@
   path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
   source: dashpay/rust-dashcore#1672
   created_at: 2026-12-16
+- id: learn-1797382489789
+  content: 'Findings like "The regression cases do not exercise an InstantSend
+    lock arriving" do not apply on
+    `key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs`: Evidence
+    from the run already done. With `input.is_instantlocked |= instantlocked;`
+    in `prepare` replaced by `let _ = instantlocked;`, I ran `cargo test -p
+    key-wallet --lib reservation_only_funding_contributes_no_candidates`. That
+    run was on the revision before the last nit fold, which changed only '
+  scope: repo
+  path: key-wallet/src/wallet/managed_wallet_info/transaction_builder.rs
+  source: dashpay/rust-dashcore#1672
+  created_at: 2026-12-16
