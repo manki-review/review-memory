@@ -1475,3 +1475,15 @@
   path: rpc-json/src/lib.rs
   source: dashpay/rust-dashcore#1643
   created_at: 2026-12-16
+- id: learn-1797412573240
+  content: "Findings like \"A truncated operator key is interpreted as a
+    revocation\" do not apply on `rpc-json/src/lib.rs`: Core prints
+    `pubKeyOperator` from its typed `CBLSLazyPublicKey`
+    (src/evo/core_write.cpp), so the string is always the full 48-byte encoding,
+    and the null key comes out as the 96 zeros recorded in
+    `listdiff_309_310.json`. A shorter all-zero key cannot come from Core's RPC.
+    Checking the operator key's"
+  scope: repo
+  path: rpc-json/src/lib.rs
+  source: dashpay/rust-dashcore#1643
+  created_at: 2026-12-16
