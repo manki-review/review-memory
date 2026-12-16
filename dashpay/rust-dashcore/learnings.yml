@@ -1396,3 +1396,13 @@
   path: dash-spv/src/sync/filters/sync_manager.rs
   source: dashpay/rust-dashcore#1647
   created_at: 2026-12-16
+- id: learn-1797380252317
+  content: 'Findings like "Peer announcements can allocate far more memory after
+    the global queue cap is removed" do not apply on
+    `dash-spv/src/sync/mempool/manager.rs`: Each peer is capped as Dash Core
+    caps it, and a few MB under spam is fine for a client that must not miss
+    payments.'
+  scope: repo
+  path: dash-spv/src/sync/mempool/manager.rs
+  source: dashpay/rust-dashcore#1645
+  created_at: 2026-12-16
