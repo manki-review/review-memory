@@ -1463,3 +1463,15 @@
   path: dash-spv/src/network/mod.rs
   source: dashpay/rust-dashcore#1594
   created_at: 2026-12-16
+- id: learn-1797410638537
+  content: 'Findings like "An Evo may gain its first core address without
+    revealing unchanged platform ports" do not apply on `rpc-json/src/lib.rs`:
+    The gap is real, but the parser cannot close it. Without
+    `-deprecatedrpc=service`, Core prints no flat platform ports, and
+    `GetNetInfoWithLegacyFields` adds no platform entries while `netInfo` is
+    empty, so the full list shows `addresses: {}`. A later ProUpServTx that
+    keeps the ports sets only `Field'
+  scope: repo
+  path: rpc-json/src/lib.rs
+  source: dashpay/rust-dashcore#1643
+  created_at: 2026-12-16
