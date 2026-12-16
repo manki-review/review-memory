@@ -1387,3 +1387,12 @@
   path: dash-spv/src/sync/filters/sync_manager.rs
   source: dashpay/rust-dashcore#1647
   created_at: 2026-12-16
+- id: learn-1797379932735
+  content: 'Findings like "A rejected filter can release a batch assigned to a
+    different peer" do not apply on `dash-spv/src/sync/filters/sync_manager.rs`:
+    At worst the batch is requested once more, and the peer that sent the bad
+    filter is banned.'
+  scope: repo
+  path: dash-spv/src/sync/filters/sync_manager.rs
+  source: dashpay/rust-dashcore#1647
+  created_at: 2026-12-16
